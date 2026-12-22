@@ -86,7 +86,6 @@ INSERT INTO zones (zone_country_id, zone_code, zone_name) VALUES
 (@coid0, '57', 'Moselle'),
 (@coid0, '58', 'Nièvre'),
 (@coid0, '59', 'Nord'),
-(@coid0, '98', 'Nouvelle-Calédonie'),
 (@coid0, '60', 'Oise'),
 (@coid0, '61', 'Orne'),
 (@coid0, '75', 'Paris'),
@@ -129,8 +128,8 @@ INSERT INTO zones (zone_country_id, zone_code, zone_name) VALUES
 (@coid9, '986', 'Wallis-et-Futuna');
 
 # Update address book and zones to geo zones tables with new zones ids
-UPDATE address_book a JOIN french_zones fz ON a.entry_zone_id = fz.zone_id AND a.entry_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10) JOIN zones z ON z.zone_name = fz.zone_name SET a.entry_zone_id = z.zone_id;
-UPDATE zones_to_geo_zones gz JOIN french_zones fz ON gz.zone_id = fz.zone_id AND gz.zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10) JOIN zones z ON z.zone_name = fz.zone_name SET gz.zone_id = z.zone_id;
+UPDATE address_book a JOIN french_zones fz ON a.entry_zone_id = fz.zone_id AND a.entry_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10) JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET a.entry_zone_id = z.zone_id;
+UPDATE zones_to_geo_zones gz JOIN french_zones fz ON gz.zone_id = fz.zone_id AND gz.zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10) JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET gz.zone_id = z.zone_id;
 
 # Update store zone
 UPDATE configuration cf JOIN french_zones fz ON cf.configuration_value = fz.zone_id JOIN zones z ON z.zone_name = fz.zone_name SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE';
