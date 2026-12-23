@@ -26,6 +26,5 @@ $define = [
     'EMAIL_CONTACT' => 'Pour de plus amples informations concernant nos services, merci de nous contacter par mail : <a href="mailto:' . $store_owner_email_address . '">' . $store_owner_email_address . "</a>\n\n",
     'EMAIL_GV_CLOSURE' => "\n" . 'Cordialement,' . "\n\n" . zen_config('STORE_OWNER') . "\nLa Direction\n\n" . '<a href="' . HTTP_SERVER . DIR_WS_CATALOG . '">' . HTTP_SERVER . DIR_WS_CATALOG . "</a>\n\n",
     'EMAIL_DISCLAIMER_NEW_CUSTOMER' => 'Cette adresse e-mail nous a été communiquée par vous ou un de nos clients. Si vous n’avez pas ouvert de compte sur ce site, ou pensez avoir reçu cet e-mail par erreur, veuillez contacter par mail: %s ',
-    'EMAIL_COUPON_INCENTIVE_HEADER' => 'Congratulations! To make your next visit to our online shop a more rewarding experience, listed below are details for a Discount Coupon created just for you!' . "\n\n",
 ];
 return $define;

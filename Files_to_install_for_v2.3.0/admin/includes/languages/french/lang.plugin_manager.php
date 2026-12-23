@@ -38,6 +38,7 @@ $define = [
     'TEXT_PLUGIN_AUTHOR' => '<strong>Auteur :</strong> %s',
     'TEXT_PLUGIN_DOWNLOAD_PAGE' => '<a target="_blank" rel="noreferrer" href="https://www.zen-cart.com/downloads.php?do=file&id=%s">Page de téléchargement du plugin</a>',
     'TEXT_NEW_PLUGIN_DOWNLOAD_AVAILABLE' => 'Une nouvelle version %1$s est disponible en téléchargement sur le <a target="_blank" rel="noreferrer" href="https://www.zen-cart.com/downloads.php?do=file&id=%2$s">forum d’assistance</a>',
+    'TEXT_CAUTION_PLUGIN_UPGRADE_AVAILABLE' => '%1$s : la version %2$s est installée, mais la version %3$s est présente dans son dossier d’extension. Sélectionnez l’extension et cliquez sur <strong>Mise à jour disponible</strong> pour effectuer la mise à jour.',
     'TEXT_CONFIRM_UNINSTALL' => 'Êtes-vous sûr de vouloir désinstaller ce plugin ?',
     'TEXT_CONFIRM_UPGRADE' => 'Êtes-vous sûr de vouloir mettre à jour ce plugin ?',
     'TEXT_CONFIRM_DISABLE' => 'Êtes-vous sûr de vouloir désactiver ce plugin ?',

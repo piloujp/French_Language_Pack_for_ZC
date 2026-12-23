@@ -4,7 +4,7 @@
  * @copyright Portions Copyright 2003 osCommerce
  * @license http://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
  * @version $Id: Leonard 2026 Feb 14 Modified in v2.2.1 $
-*/
+ */
 
 $define = [
     'HEADING_TITLE' => 'États de Commande',
