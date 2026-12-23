@@ -7,8 +7,8 @@
 */
 $define = [
     'TEXT_DATA_OUT_OF_RANGE' => 'Données hors limites',
-    'TEXT_MIN_GENERAL_ADMIN' => 'La valeur minimale entrée n’était pas un nombre entier.',
-    'TEXT_MAX_GENERAL_ADMIN' => 'La valeur saisie comme maximum n’était pas un nombre entier.',
+    'TEXT_MIN_GENERAL_ADMIN' => 'La valeur minimale saisie pour « %1$s » doit être un nombre entier supérieur ou égal à %2$s. La valeur que vous avez saisie (%3$s) n’a pas été enregistrée.',
+    'TEXT_MAX_GENERAL_ADMIN' => 'La valeur saisie comme maximum pour « %1$s » doit être un nombre entier supérieur ou égal à %2$s. La valeur que vous avez saisie (%3$s) n’a pas été enregistrée.',
 
     'TEXT_HINT_CUSTOMERS_ACTIVATION_TOKEN_LENGTH' => 'La valeur doit être un entier compris entre 12 et 100.',
     'TEXT_HINT_CUSTOMERS_ACTIVATION_TOKEN_VALID_MINUTES' => 'La valeur doit être un entier compris entre 1 et 1440.',

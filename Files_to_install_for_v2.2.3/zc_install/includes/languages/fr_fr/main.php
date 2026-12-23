@@ -3,7 +3,7 @@
  * @copyright Copyright 2003-2026 Zen Cart Development Team
  * @copyright Portions Copyright 2003 osCommerce
  * @license http://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
- * @version $Id: Scott Wilson 2026 Mar 19 Modified in v2.2.1 $
+ * @version $Id: Ian Wilson 2026 Dec 10 Modified in v2.2.3 $
  */
 
 return [
@@ -60,7 +60,7 @@ return [
 'TEXT_EXAMPLE_DB_HOST' => 'généralement "localhost"',
 'TEXT_EXAMPLE_DB_USER' => 'entrez votre nom d’utilisateur MySQL',
 'TEXT_EXAMPLE_DB_PWD' => 'entrez le mot de passe de votre utilisateur MySQL',
-'TEXT_EXAMPLE_DB_PREFIX' => 'usually best left blank, or use zen_',
+'TEXT_EXAMPLE_DB_PREFIX' => 'Il est généralement préférable de laisser ce champ vide, ou d’utiliser zen_',
 'TEXT_EXAMPLE_DB_NAME' => 'entrez le nom de votre base de données MySQL',
 'TEXT_EXAMPLE_CACHEDIR' => 'pointe généralement vers l’équivalent du dossier /your/user/home/public_html/zencart/cache',
 'TEXT_DATABASE_SETUP_CONNECTION_ERROR_DIALOG_TITLE' => 'Il y a quelques problèmes',
@@ -108,6 +108,7 @@ return [
 'TEXT_HELP_CONTENT_UPGRADEADMINPWD' => '%%TEXT_HELP_CONTENT_UPGRADEADMINNAME%%',
 'TEXT_VALIDATION_ADMIN_PASSWORD' => 'Un mot de passe valide est requis',
 'TEXT_ERROR_ADMIN_CREDENTIALS' => 'Impossible de vérifier les informations d’identification d’administrateur que vous avez fournies.<br><br>' . '%%TEXT_HELP_CONTENT_UPGRADEADMINNAME%%',
+'TEXT_ERROR_UPGRADE_NOT_AUTHORIZED' => 'La demande de mise à niveau de la base de données n’a pas été autorisée. Veuillez saisir à nouveau les identifiants d’administrateur et réessayer.',
 'TEXT_UPGRADE_IN_PROGRESS' => 'Mise à niveau en cours. La progression de chaque étape est indiquée ci-dessous...',
 'TEXT_UPGRADE_TO_VER_X_COMPLETED' => 'Mise à niveau vers la version %s terminée.',
 'TEXT_CANNOT_DETECT_VERSION' => 'ERREUR FATALE : Impossible de détecter la version existante de la base de données Zen Cart. Soit elle est trop ancienne (antérieure à la v1.2.6, auquel cas effectuez d’abord une mise à niveau vers la v1.2.6), soit elle est sérieusement endommagée.',
@@ -129,6 +130,8 @@ return [
 'TEXT_ERROR_PROBLEMS_WRITING_CONFIGUREPHP_FILES' => 'Des problèmes sont survenus lors de la préparation et du stockage des fichiers configure.php. VOTRE INSTALLATION N’EST PAS TERMINÉE !<br>Des détails techniques supplémentaires peuvent être trouvés dans votre dossier /logs.',
 'TEXT_ERROR_COULD_NOT_READ_CFGFILE_TEMPLATE' => 'Impossible de lire la présentation du fichier de configuration principal : %s. Veuillez vous assurer que le fichier existe et est lisible.',
 'TEXT_ERROR_COULD_NOT_WRITE_CONFIGFILE' => 'Impossible d’écrire le fichier de configuration généré : %s. Veuillez vous assurer que le fichier existe et est accessible en écriture.',
+'TEXT_ERROR_DATABASE_HOLDS_STORE' => 'Rien n’a été modifié : cette base de données contient déjà une boutique Zen Cart, et les paramètres saisis ne correspondent pas à ceux figurant dans le fichier configure.php de cette boutique. Pour procéder à une réinstallation par-dessus, saisissez les paramètres de base de données propres à cette boutique, ou supprimez au préalable les fichiers configure.php de celle-ci.',
+'TEXT_ERROR_CONFIGFILE_DATABASE_CHANGED' => 'Les fichiers de configuration n’ont pas été créés : %s utilise déjà des paramètres de base de données différents. Pour effectuer l’installation dans une base de données différente, supprimez les fichiers configure.php existants (dans les répertoires de la boutique et de l’administration) puis relancez le programme d’installation.',
 'TEXT_ERROR_STORE_CONFIGURE' => 'Le fichier du catalogue /includes/configure.php n’existe pas, n’est pas lisible ou n’est pas accessible en écriture',
 'TEXT_ERROR_ADMIN_CONFIGURE' => 'Le fichier de l’Administration /admin/includes/configure.php n’existe pas, n’est pas lisible ou n’est pas accessible en écriture',
 'TEXT_ERROR_PHP_VERSION' => str_replace(["\n", "\r"], '', 'Version PHP incorrecte.<p>La version PHP que vous utilisez (' . PHP_VERSION . ') n’est pas adaptée.</p><p>Cette version de Zen Cart&reg; est compatible avec les versions PHP 8.2 à 8.5.<br>Consultez le site Web <a href="https://www.zen-cart.com">www.zen-cart.com</a> pour connaître la dernière version de Zen Cart&reg;.</p><p>Pour plus d’informations sur la compatibilité des versions et la configuration requise du serveur, consultez la <a href="https://docs.zen-cart.com/user/first_steps/server_requirements/">Configuration requise du serveur Zen Cart</a>.</p>'),

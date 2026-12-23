@@ -67,7 +67,7 @@ $define = [
 
     'MODULE_PAYMENT_PAYPALR_TEXT_TRY_AGAIN' => 'Veuillez réessayer, sélectionnez un autre mode de paiement ou contactez-nous pour obtenir de l’aide.',
 
-    'MODULE_PAYMENT_PAYPALR_CARD_PROCESSING' => 'En payant avec votre carte, vous reconnaissez que vos données seront traitées par PayPal sous réserve des conditions générales disponibles sur PayPal.com.',  //- %s is filled in with a link
+    'MODULE_PAYMENT_PAYPALR_CARD_PROCESSING' => 'En réglant par carte, vous reconnaissez que vos données seront traitées par PayPal, conformément aux %s disponibles sur PayPal.com.',  //- %s is filled in with a link
     'MODULE_PAYMENT_PAYPALR_PAYPAL_PRIVACY_STMT' => 'Politique de confidentialité de PayPal',
     'MODULE_PAYMENT_PAYPALR_PAYPAL_PRIVACY_LINK' => 'https://www.paypal.com/fr/legalhub/privacy-full',
 
