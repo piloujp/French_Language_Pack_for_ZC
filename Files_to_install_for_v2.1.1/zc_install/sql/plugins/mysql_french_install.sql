@@ -43,8 +43,8 @@ FROM products_options_values WHERE language_id = @default_lang;
 INSERT IGNORE INTO manufacturers_info (manufacturers_id, languages_id, manufacturers_url)
 SELECT manufacturers_id, @lan_id, manufacturers_url
 FROM manufacturers_info WHERE languages_id = @default_lang;
-INSERT IGNORE INTO orders_status (orders_status_id, language_id, orders_status_name, orders_status_color_code, sort_order)
-SELECT orders_status_id, @lan_id, orders_status_name, orders_status_color_code, sort_order
+INSERT IGNORE INTO orders_status (orders_status_id, language_id, orders_status_name, sort_order)
+SELECT orders_status_id, @lan_id, orders_status_name, sort_order
 FROM orders_status WHERE language_id = @default_lang;
 INSERT IGNORE INTO coupons_description (coupon_id, language_id, coupon_name, coupon_description)
 SELECT coupon_id, @lan_id, coupon_name, coupon_description
@@ -218,7 +218,7 @@ INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone
 # Update store zone
 UPDATE configuration cf
 INNER JOIN french_zones fz ON cf.configuration_value = fz.zone_id
-INNER JOIN zones z ON z.zone_name = fz.zone_name SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE';
+INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE';
 
 # Delete temporary table
 DROP TABLE french_zones;
@@ -233,5 +233,5 @@ SELECT project_version_key, project_version_major, project_version_minor, projec
 FROM project_version;
 
 ## Now set to new version
-UPDATE project_version SET project_version_comment = 'New Installation-v210 with French Language Pack v2.2.3', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Main';
-UPDATE project_version SET project_version_comment = 'New Installation-v210 with French Language Pack v2.2.3', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Database';
+UPDATE project_version SET project_version_comment = 'New Installation-v211 with French Language Pack v2.2.6', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Main';
+UPDATE project_version SET project_version_comment = 'New Installation-v211 with French Language Pack v2.2.6', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Database';

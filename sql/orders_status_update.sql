@@ -10,7 +10,7 @@ UPDATE layout_boxes SET layout_box_status=1, layout_box_sort_order=0 WHERE layou
 
 # if POSM is installed
 SET @tbl_posm_exists = (SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name = 'products_options_stock_names');
-SET @sql_posm = IF(@tbl_posm_exists = 0,'SELECT 1','UPDATE IGNORE products_options_stock_names SET pos_name="En rupture de stock" WHERE language_id=@lan_id AND pos_name_id=1');
+SET @sql_posm = IF(@tbl_posm_exists = 0,'SELECT 1','INSERT INTO products_options_stock_names (pos_name_id, language_id, pos_name) VALUE (1, @lan_id, "En rupture de stock") ON DUPLICATE KEY UPDATE pos_name="En rupture de stock"');
 PREPARE stmt_posm FROM @sql_posm;
 EXECUTE stmt_posm;
 DEALLOCATE PREPARE stmt_posm;

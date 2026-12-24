@@ -121,7 +121,8 @@ INSERT INTO zones (zone_country_id, zone_code, zone_name) VALUES
 (@coid7, '988', 'Nouvelle-Calédonie'),
 (@coid3, '987', 'Polynésie française'),
 (@coid8, '975', 'Saint-Pierre-et-Miquelon'),
-(@coid10, '984', 'Terres australes et antarctiques françaises'),
+/* Too long for ZC < 2.1.0. un-comment next line for version >= 2.1.0 */
+/*(@coid10, '984', 'Terres australes et antarctiques françaises'),*/
 /* (xxx, '989', 'Clipperton'),
  (xxx, '977', 'Saint-Barthélemy'),
  (xxx, '978', 'Saint-Martin'),*/
@@ -132,10 +133,6 @@ UPDATE address_book a INNER JOIN french_zones fz ON a.entry_zone_id = fz.zone_id
 INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET a.entry_zone_id = z.zone_id;
 UPDATE zones_to_geo_zones gz INNER JOIN french_zones fz ON gz.zone_id = fz.zone_id AND gz.zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10)
 INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET gz.zone_id = z.zone_id;
-
-# Update store zone
-UPDATE configuration cf INNER JOIN french_zones fz ON cf.configuration_value = fz.zone_id
-INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE';
 
 # Delete temporary table
 DROP TABLE french_zones;

@@ -5,7 +5,7 @@
 # * @copyright Copyright 2003-2026 Zen Cart Development Team
 # * @copyright Portions Copyright 2003 osCommerce
 # * @license http://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
-# * @version $Id: pilou2/piloujp 2025 May 4 Modified in v2.1.0 $
+# * @version $Id: pilou2/piloujp 2026 Dec 24 Modified in v1.5.8a $
 #
 # NOTE: UTF8 files need to be saved with encoding format set to UTF8-without-BOM.
 #
@@ -43,8 +43,8 @@ FROM products_options_values WHERE language_id = @default_lang;
 INSERT IGNORE INTO manufacturers_info (manufacturers_id, languages_id, manufacturers_url)
 SELECT manufacturers_id, @lan_id, manufacturers_url
 FROM manufacturers_info WHERE languages_id = @default_lang;
-INSERT IGNORE INTO orders_status (orders_status_id, language_id, orders_status_name, orders_status_color_code, sort_order)
-SELECT orders_status_id, @lan_id, orders_status_name, orders_status_color_code, sort_order
+INSERT IGNORE INTO orders_status (orders_status_id, language_id, orders_status_name, sort_order)
+SELECT orders_status_id, @lan_id, orders_status_name, sort_order
 FROM orders_status WHERE language_id = @default_lang;
 INSERT IGNORE INTO coupons_description (coupon_id, language_id, coupon_name, coupon_description)
 SELECT coupon_id, @lan_id, coupon_name, coupon_description
@@ -201,8 +201,8 @@ INSERT INTO zones (zone_country_id, zone_code, zone_name) VALUES
 (@coid7, '988', 'Nouvelle-Calédonie'),
 (@coid3, '987', 'Polynésie française'),
 (@coid8, '975', 'Saint-Pierre-et-Miquelon'),
-(@coid10, '984', 'Terres australes et antarctiques françaises'),
-/* (xxx, '989', 'Clipperton'),
+/*(@coid10, '984', 'Terres australes et antarctiques françaises'),
+ (xxx, '989', 'Clipperton'),
  (xxx, '977', 'Saint-Barthélemy'),
  (xxx, '978', 'Saint-Martin'),*/
 (@coid9, '986', 'Wallis-et-Futuna');
@@ -218,7 +218,7 @@ LEFT JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_
 # Update store zone
 UPDATE configuration cf
 LEFT JOIN french_zones fz ON cf.configuration_value = fz.zone_id
-LEFT JOIN zones z ON z.zone_name = fz.zone_name SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE';
+LEFT JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE' AND z.zone_id IS NOT NULL;
 
 # Delete temporary table
 DROP TABLE french_zones;
@@ -233,5 +233,5 @@ SELECT project_version_key, project_version_major, project_version_minor, projec
 FROM project_version;
 
 ## Now set to new version
-UPDATE project_version SET project_version_comment = 'New Installation-v158 with French Language Pack v2.2.3', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Main';
-UPDATE project_version SET project_version_comment = 'New Installation-v158 with French Language Pack v2.2.3', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Database';
+UPDATE project_version SET project_version_comment = 'New Installation-v158 with French Language Pack v2.2.6', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Main';
+UPDATE project_version SET project_version_comment = 'New Installation-v158 with French Language Pack v2.2.6', project_version_date_applied = now() WHERE project_version_key = 'Zen-Cart Database';
