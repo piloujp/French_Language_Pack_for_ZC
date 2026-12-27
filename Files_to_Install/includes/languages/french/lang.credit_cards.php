@@ -1,8 +1,7 @@
 <?php
-if (zen_config('SHOW_ACCEPTED_CREDIT_CARDS', '0') === '0') {
-    return[];
+if (!defined('SHOW_ACCEPTED_CREDIT_CARDS')) {
+    return;
 }
-
 global $template, $current_page_base;
 $define = [
     'TEXT_ACCEPTED_CREDIT_CARDS' => '<strong>Nous acceptons :</strong> ',

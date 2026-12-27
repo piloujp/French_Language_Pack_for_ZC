@@ -10,6 +10,7 @@ $define = [
     'TABLE_HEADING_NEW_PAYMENT_ADDRESS' => '... ou choisissez depuis votre carnet d’adresses',
     'TITLE_CONTINUE_CHECKOUT_PROCEDURE' => '<strong>Continuer</strong>',
     'TEXT_CONTINUE_CHECKOUT_PROCEDURE' => '- vers la méthode de paiement.',
+    'ERROR_ADDRESS_BOOK_FULL' => 'Votre carnet d’adresses est plein. Veuillez supprimer une adresse inutile pour pouvoir en enregistrer une nouvelle.',
 ];
 
 return $define;
