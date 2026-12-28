@@ -118,10 +118,8 @@ a.anclink {
 
 </style> </head>
   <body>
-    <div class="en" id="en"> <img id="lang" src="flags-US-FR_small.webp" alt="Toggle language"
-
-        title="Pour changer entre l'anglais et le français, cliquez ici!" onclick="chglan()"
-
+    <div class="en" id="en"> <img id="lang" src="flags-US-FR_small.webp" alt="Toggle language"
+        title="Pour changer entre l'anglais et le français, cliquez ici!" onclick="chglan()"
         height="24" width="56">
       <div>
         <h1 class="title">Zen Cart v2 French language pack documentation</h1>
@@ -150,8 +148,8 @@ a.anclink {
           have just downloaded and <b>copy all files</b> in your site folder. <b>Extract
             Zen Cart French Language Pack</b> too and <b>copy all content of
             folder <i>FILES_TO_INSTALL</i></b> to your cart. If you want to
-          install an older version of Zen Cart, version 1.5.8a or other, please
-          use respective folder as below:</p>
+          install an older version of Zen Cart, please use respective folder as
+          below:</p>
         <p class="texte"> Files_to_install_for_v1.5.8 for ZC v1.5.8 and 1.5.8a.</p>
         <p class="texte">Files_to_install_for_v2.1.0 for ZC v2.0.0, v2.0.1 and
           v2.1.0.</p>
@@ -169,8 +167,7 @@ a.anclink {
           problem with system check, you can proceed to install like a normal
           Zen Cart by clicking on 'Continue' button. After your first login in
           admin, installation is done!</p>
-        <p class="texte">At install time, the French Language Pack changes <span
-
+        <p class="texte">At install time, the French Language Pack changes <span
             style="color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, &quot;Segoe UI&quot;, Arial, freesans, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">weight
             unit to kilograms, size unit to centimeters, and activates the
             languages sidebox.<br>
@@ -188,8 +185,8 @@ a.anclink {
           and <b>rename admin folder</b> to the same name as your running Zen
           Cart®. Then <b>copy folders admin</b> (renamed to your real admin
           folder name), <b>includes and zc_plugins</b> from <i>FILES_TO_INSTALL</i>
-          folder. If you want to install an older version of Zen Cart, version
-          1.5.8a or other, please use respective folder as below:</p>
+          folder. If you want to install an older version of Zen Cart, please
+          use respective folder as below:</p>
         <p class="texte">Files_to_install_for_v1.5.8 for ZC v1.5.8 and 1.5.8a. </p>
         <p class="texte">Files_to_install_for_v2.1.0 for ZC v2.0.0, v2.0.1 and
           v2.1.0.</p>
@@ -234,20 +231,17 @@ a.anclink {
         rate, set your store location and postal code, define some geo-zones for
         your shipping modules and set these modules and payment ones too
         according to these zones.<br>
-        Please have a look at Zen Cart documentation, starting by here: <a href="https://docs.zen-cart.com/user/new_user_topics/"
-
+        Please have a look at Zen Cart documentation, starting by here: <a href="https://docs.zen-cart.com/user/new_user_topics/"
           title="Zen Cart Documentation" target="_blank">https://docs.zen-cart.com/user/new_user_topics/</a></p>
       <p class="title3">Recommended plugins</p>
-      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=30"
-
+      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=30"
           title="Language/Currency Links in Header" target="_blank">Language/Currency
           Links in Header</a></p>
       <p class="texte"></p>
       <p class="texte">This plugin should be in any multilingual Zen Cart.
         Having language switch in header is very useful and practical especially
         on mobile displays.</p>
-      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=2370"
-
+      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=2370"
           title="Postcode auto fill plugin part 1" target="_blank">Postcode auto
           fill</a></p>
       <p class="texte">This plugin was designed to help customers to fill create
@@ -276,9 +270,13 @@ a.anclink {
       <p class="texte">If you want to remove French zones, you must do it first
         using the file '<b>../sql/uninstall_french_zones.sql</b>'. Be aware that
         this might render any tax zone you defined using these French zones
-        unusable. If you use a prefix in front of your tables name, you must add
-        it to any table name in the file before using it. I would advise to let
-        these zones there if you don't have database size problems.</p>
+        unusable and you should delete or correct them.</p>
+      <p class="texte">If you use a prefix in front of your tables name, you
+        must add it to any table name in the file before using it in tools like
+        phpMyAdmin. If you use Zen Cart's '<span style="color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, &quot;Segoe UI&quot;, Arial, freesans, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Install
+          SQL Patches', no need to change anything, just use the file as is</span>.
+        I would advise to let these zones there if you don't have database size
+        problems.</p>
       <p class="texte">Set default language to English or whatever you want and
         <b>delete French language</b> from Zen Cart Admin menu
         'Localization&gt;Languages'.<br>
@@ -291,7 +289,7 @@ a.anclink {
       <p class="texte">Zen Cart forum support thread can be found here: <a href="https://www.zen-cart.com/threads/206278">https://www.zen-cart.com/threads/206278</a><br>
         GitHub repository is here: <a href="https://github.com/piloujp/French_Language_Pack_for_ZC">https://github.com/piloujp/French_Language_Pack_for_ZC</a></p>
       <p class="title2">Version history</p>
-      <p class="texte">v2.2.6 - December 24 2026<br>
+      <p class="texte">v2.2.7 - December 28 2026<br>
         Update for Zen Cart version 2.2.3.<br>
         Important fixes for databases using tables with prefixes.<br>
         SQL queries updated to perform with any supported ZC version.<br>
@@ -331,10 +329,8 @@ a.anclink {
       <p class="texte">v1.0.0 - June 12 2024<br>
         Original release.</p>
     </div>
-    <div class="fr" id="fr"> <img id="lang" src="flags-US-FR_small.webp" alt="Changer de langue"
-
-        title="Click here to change language between English and French" onclick="chglan()"
-
+    <div class="fr" id="fr"> <img id="lang" src="flags-US-FR_small.webp" alt="Changer de langue"
+        title="Click here to change language between English and French" onclick="chglan()"
         height="24" width="56">
       <div>
         <h1 class="title">Documentation pour Zen Cart v2 French language pack</h1>
@@ -368,8 +364,8 @@ a.anclink {
             fichiers</b> dans le répertoire de votre nouveau site. <b>Décompressez</b>
           également le <b>pack de langue française</b> et <b>copiez tout le
             contenu du dossier <i>FILES_TO_INSTALL</i></b>. Si vous voulez
-          installer une ancienne version de Zen Cart, v1.5.8a ou v2.1.0,
-          veuillez utiliser les répertoires respectifs ci-dessous :</p>
+          installer une ancienne version de Zen Cart, veuillez utiliser les
+          répertoires respectifs ci-dessous :</p>
         <p class="texte">Files_to_install_for_v1.5.8 pour ZC v1.5.8 et 1.5.8a. </p>
         <p class="texte">Files_to_install_for_v2.1.0 pour ZC v2.0.0, v2.0.1 et
           v2.1.0.</p>
@@ -403,9 +399,9 @@ a.anclink {
           que celui de votre Zen Cart® en cours d’utilisation. <b>Copiez</b>
           ensuite sur votre site les dossiers <b>admin</b> (renommé en votre
           vrai nom de dossier administrateur), <b>include</b> et <b>zc_plugins</b>
-          qui sont dans le répertoire <i>Files_to_Install</i>. Si vous voulez
-          installer une ancienne version de Zen Cart, v1.5.8a ou v2.1.0,
-          veuillez utiliser les répertoires respectifs ci-dessous :</p>
+          qui sont dans le répertoire <i>Files_to_install</i>. Si vous voulez
+          installer une ancienne version de Zen Cart, veuillez utiliser les
+          répertoires respectifs ci-dessous :</p>
         <p class="texte">Files_to_install_for_v1.5.8 pour ZC v1.5.8 et 1.5.8a. </p>
         <p class="texte">Files_to_install_for_v2.1.0 pour ZC v2.0.0, v2.0.1 et
           v2.1.0.</p>
@@ -455,21 +451,18 @@ a.anclink {
         l'emplacement de votre magasin et votre code postal, définir des zones
         géographiques pour vos modules d'expédition et définir également ces
         modules ainsi que ceux de paiement en fonction de ces zones. . Veuillez
-        consulter la documentation Zen Cart, en commençant par ici&nbsp;: <a href="https://docs.zen-cart.com/user/new_user_topics/"
-
+        consulter la documentation Zen Cart, en commençant par ici&nbsp;: <a href="https://docs.zen-cart.com/user/new_user_topics/"
           title="Zen Cart Documentation" target="_blank">https://docs.zen-cart.com/user/new_user_topics/</a></p>
       <p class="texte"> </p>
       <p class="title3">Plugins recommandés</p>
-      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=30"
-
+      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=30"
           title="Language/Currency Links in Header" target="_blank">Language/Currency
           Links in Header</a></p>
       <p class="texte"></p>
       <p class="texte">Ce plugin devrait être dans n'importe quel Zen Cart
         multilingue. Avoir le changement de langue dans l’en-tête est très utile
         et pratique notamment sur les écrans mobiles.</p>
-      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=2370"
-
+      <p class="texte"><a href="https://www.zen-cart.com/downloads.php?do=file&amp;id=2370"
           title="Postcode auto fill plugin part 1" target="_blank">Postcode auto
           fill</a></p>
       <p class="texte">Ce plugin a été conçu pour aider les clients à remplir un
@@ -503,11 +496,15 @@ a.anclink {
       <p class="texte">Si vous souhaitez supprimer les zones françaises, vous
         devez d'abord utiliser le fichier '<b>../sql/uninstall_french_zones.sql</b>'.
         Sachez que cela pourrait rendre inutilisables les zones fiscales que
-        vous auriez définies en vous appuyant sur ces zones françaises. Si vous
-        utilisez un préfixe pour les noms de vos tables, vous devez l'ajouter à
-        chaque nom de table présent dans le fichier avant de l'utiliser. Je vous
-        conseille de conserver ces zones, sauf si vous rencontrez des problèmes
-        liés à la taille de votre base de données.</p>
+        vous auriez définies en vous appuyant sur ces zones françaises, vous
+        devriez les effacer ou les corriger au plus tôt. </p>
+      <p class="texte">Si vous utilisez un préfixe devant le nom de vos tables,
+        vous devez l'ajouter à chaque nom de table présent dans le fichier avant
+        de l'utiliser avec des outils tels que phpMyAdmin. Si vous utilisez la
+        fonctionnalité « Install SQL Patches » (Installation de correctifs SQL)
+        de Zen Cart, aucune modification n'est nécessaire ; utilisez simplement
+        le fichier tel quel. Je vous conseille de conserver ces zones, sauf si
+        vous rencontrez des problèmes liés à la taille de votre base de données.</p>
       <p class="texte">Définissez l'anglais comme la langue par défaut ou celle
         de votre choix et <b>supprimez la langue française à partir du menu
           administrateur</b> de Zen Cart « Localisation &gt; Langues ».<br>
@@ -522,13 +519,14 @@ a.anclink {
         disponible ici : <a href="https://www.zen-cart.com/threads/206278">https://www.zen-cart.com/threads/206278</a><br>
         Le dépôt GitHub se trouve ici : <a href="https://github.com/piloujp/French_Language_Pack_for_ZC">https://github.com/piloujp/French_Language_Pack_for_ZC</a></p>
       <p class="title2">Historique des versions</p>
-      <p class="texte">v2.2.6 - 24 Décembre 2026<br>
+      <p class="texte">v2.2.7 - 28 Décembre 2026<br>
         Mise à jour pour Zen Cart version 2.2.3.<br>
         Importantes corrections pour les bases de données utilisant des tables
         avec préfixes.<br>
-        Requêtes SQL mise à jour pour fonctionner correctement avec toutes les versions supportées de ZC.<br>
-        Mise à jour de constantes de langue pour les différentes
-        versions supportées.<br>
+        Requêtes SQL mise à jour pour fonctionner correctement avec toutes les
+        versions supportées de ZC.<br>
+        Mise à jour de constantes de langue pour les différentes versions
+        supportées.<br>
         Ajout d'un fichier de déinstallation des zones françaises.<br>
         Ajout et mise à jour de traductions de plugins.</p>
       <p class="texte">v2.2.0 - 27 Mars 2026<br>

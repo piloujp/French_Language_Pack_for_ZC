@@ -19,5 +19,8 @@ WHERE a.entry_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@c
 DELETE gz.* FROM zones_to_geo_zones gz INNER JOIN zones z ON gz.zone_id = z.zone_id AND gz.zone_country_id = z.zone_country_id
 WHERE gz.zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10);
 
+# Clear the store zone if it is one of the deleted zones
+UPDATE configuration SET configuration_value = '0' WHERE configuration_key = 'STORE_ZONE' AND configuration_value IN (SELECT zone_id FROM zones WHERE zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10));
+
 # Delete French zones
 DELETE FROM zones WHERE zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10);
