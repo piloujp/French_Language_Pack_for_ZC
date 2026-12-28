@@ -1,6 +1,6 @@
 <?php
 $define = [
-    'TEXT_GREETING_GUEST' => 'Bienvenue, réjouissez-vous devant notre vitrine en ligne.',
+    'TEXT_GREETING_GUEST' => 'Bienvenue, <span class="greetUser">invité !</span> Souhaitez-vous <a href="%s">vous connecter</a> ?',
     'TEXT_GREETING_GUEST_SHOWCASE' => 'Bienvenue, profitez de notre vitrine en ligne.',
     'TEXT_GREETING_PERSONAL' => 'Bonjour <span class="greetUser">%s</span>! Voulez-vous voir nos dernières <a href="%s">nouveautés</a> ?',
     'TEXT_INFORMATION' => 'Définissez ici la copie de votre page d’index principale.',
