@@ -11,7 +11,8 @@ SELECT countries_id FROM countries WHERE countries_iso_code_3 = 'WLF' INTO @coid
 SELECT countries_id FROM countries WHERE countries_iso_code_3 = 'ATF' INTO @coid10;
 
 # Create a temporary table with old zones ids
-CREATE TABLE french_zones (PRIMARY KEY (zone_id)) as SELECT zone_id, zone_country_id, zone_code, zone_name FROM zones WHERE zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10);
+CREATE TABLE french_zones (PRIMARY KEY (zone_id)) AS
+SELECT zone_id, zone_country_id, zone_code, zone_name FROM zones WHERE zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10);
 
 # Delete old French zones
 DELETE FROM zones WHERE zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10);
@@ -129,14 +130,17 @@ INSERT INTO zones (zone_country_id, zone_code, zone_name) VALUES
 (@coid9, '986', 'Wallis-et-Futuna');
 
 # Update address book and zones to geo zones tables with new zones ids
-UPDATE address_book a INNER JOIN french_zones fz ON a.entry_zone_id = fz.zone_id AND a.entry_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10)
-INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET a.entry_zone_id = z.zone_id;
-UPDATE zones_to_geo_zones gz INNER JOIN french_zones fz ON gz.zone_id = fz.zone_id AND gz.zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10)
-INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET gz.zone_id = z.zone_id;
+UPDATE address_book a
+LEFT JOIN french_zones fz ON a.entry_zone_id = fz.zone_id AND a.entry_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10)
+LEFT JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET a.entry_zone_id = z.zone_id WHERE z.zone_id IS NOT NULL;
+UPDATE zones_to_geo_zones gz
+LEFT JOIN french_zones fz ON gz.zone_id = fz.zone_id AND gz.zone_country_id IN (@coid0,@coid1,@coid2,@coid3,@coid4,@coid5,@coid6,@coid7,@coid8,@coid9,@coid10)
+LEFT JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET gz.zone_id = z.zone_id WHERE z.zone_id IS NOT NULL;
 
 # Update store zone
-UPDATE configuration cf INNER JOIN french_zones fz ON cf.configuration_value = fz.zone_id
-INNER JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET cf.configuration_value = z.zone_id WHERE configuration_key = 'STORE_ZONE';
+UPDATE configuration cf
+LEFT JOIN french_zones fz ON cf.configuration_value = fz.zone_id
+LEFT JOIN zones z ON z.zone_name = fz.zone_name AND z.zone_country_id = fz.zone_country_id SET cf.configuration_value = z.zone_id WHERE z.zone_id IS NOT NULL AND configuration_key = 'STORE_ZONE';
 
 # Delete temporary table
 DROP TABLE french_zones;

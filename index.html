@@ -268,9 +268,10 @@ a.anclink {
         them.</p>
       <p class="title2">Uninstall</p>
       <p class="texte">If you want to remove French zones, you must do it first
-        using the file '<b>../sql/uninstall_french_zones.sql</b>'. Be aware that
-        this might render any tax zone you defined using these French zones
-        unusable and you should delete or correct them.</p>
+        using the file '<b>../sql/uninstall_french_zones.sql</b>'. Warning: any
+        tax that relied on a deleted zone may end up being <b>applied globally</b>
+        to all customers; you must delete or correct these taxes <b>as soon as
+          possible</b>.</p>
       <p class="texte">If you use a prefix in front of your tables name, you
         must add it to any table name in the file before using it in tools like
         phpMyAdmin. If you use Zen Cart's '<span style="color: rgb(51, 51, 51); font-family: &quot;Helvetica Neue&quot;, Helvetica, &quot;Segoe UI&quot;, Arial, freesans, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Install
@@ -284,7 +285,8 @@ a.anclink {
         '../french' folders or just let them where they are if you plan to
         re-install French language later.<br>
         Don't forget to remove any admin setting you did specifically for
-        French. </p>
+        French. And if your store zone was a French one, it has been reset to 0,
+        please choose a new one if necessary.</p>
       <p class="title2">Links</p>
       <p class="texte">Zen Cart forum support thread can be found here: <a href="https://www.zen-cart.com/threads/206278">https://www.zen-cart.com/threads/206278</a><br>
         GitHub repository is here: <a href="https://github.com/piloujp/French_Language_Pack_for_ZC">https://github.com/piloujp/French_Language_Pack_for_ZC</a></p>
@@ -398,8 +400,8 @@ a.anclink {
             française</b> et <b>renommez le dossier admin</b> avec le même nom
           que celui de votre Zen Cart® en cours d’utilisation. <b>Copiez</b>
           ensuite sur votre site les dossiers <b>admin</b> (renommé en votre
-          vrai nom de dossier administrateur), <b>include</b> et <b>zc_plugins</b>
-          qui sont dans le répertoire <i>Files_to_install</i>. Si vous voulez
+          vrai nom de dossier administrateur), <b>includes</b> et <b>zc_plugins</b>
+          qui sont dans le répertoire <i>FILES_TO_INSTALL</i>. Si vous voulez
           installer une ancienne version de Zen Cart, veuillez utiliser les
           répertoires respectifs ci-dessous :</p>
         <p class="texte">Files_to_install_for_v1.5.8 pour ZC v1.5.8 et 1.5.8a. </p>
@@ -492,12 +494,12 @@ a.anclink {
       <p class="texte">Sachez que certains plugins comme la version japonaise de
         Bootstrap ont des fichiers personnalisés autres que des fichiers de
         langue et vous devrez peut-être les fusionner plutôt que de les copier.</p>
-      <p class="title2">Uninstall</p>
+      <p class="title2">Désintallation</p>
       <p class="texte">Si vous souhaitez supprimer les zones françaises, vous
         devez d'abord utiliser le fichier '<b>../sql/uninstall_french_zones.sql</b>'.
-        Sachez que cela pourrait rendre inutilisables les zones fiscales que
-        vous auriez définies en vous appuyant sur ces zones françaises, vous
-        devriez les effacer ou les corriger au plus tôt. </p>
+        Attention : toute taxe qui utilisait une zone éffacée risque d'être <b>appliquée
+          globalement</b> à tous les clients, vous devez les effacer ou les
+        corriger <b>au plus tôt</b>. </p>
       <p class="texte">Si vous utilisez un préfixe devant le nom de vos tables,
         vous devez l'ajouter à chaque nom de table présent dans le fichier avant
         de l'utiliser avec des outils tels que phpMyAdmin. Si vous utilisez la
@@ -513,7 +515,9 @@ a.anclink {
         où ils se trouvent si vous envisagez de réinstaller la langue française
         ultérieurement.<br>
         N'oubliez pas de modifier tout paramètre d'administration que vous avez
-        ajusté spécifiquement pour le français.</p>
+        ajusté spécifiquement pour le français. Et si la zone de votre magasin
+        était une zone française, elle a été réinitialisée à 0 ; veuillez en
+        choisir une nouvelle si nécessaire.</p>
       <p class="title2">Liens</p>
       <p class="texte">Le fil de discussion d’aide du forum Zen Cart est
         disponible ici : <a href="https://www.zen-cart.com/threads/206278">https://www.zen-cart.com/threads/206278</a><br>
