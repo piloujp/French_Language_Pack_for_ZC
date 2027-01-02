@@ -289,7 +289,6 @@ $define = [
     'HEADER_TITLE_QUICK_ACTIONS' => 'Actions rapides',
     'HEADER_TITLE_SUPPORT_SITE' => 'Support',
     'HEADER_TITLE_TOP' => 'Accueil',
-    'HEADER_TITLE_VERSION' => 'Détails du serveur',
     'HEADER_TITLE_VERSION_SYSTEM_CHECK' => 'Vérification du système',
     'HEADER_TITLE_VERSION_UP_TO_DATE' => 'Votre système est à jour.',
     'HEADING_TITLE_SEARCH_DETAIL' => 'Rechercher :',

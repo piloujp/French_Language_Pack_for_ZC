@@ -11,19 +11,19 @@ $define = [
 ',
     'SUB_HEADING_TITLE_1' => 'Acheter un ' . TEXT_GV_NAMES,
     'SUB_HEADING_TEXT_1' => TEXT_GV_NAMES . ' sont achetés comme n’importe quel autre article dans notre magasin. Vous pouvez les payer en utilisant le(s) mode(s) de paiement standard du magasin.
-  Une fois acheté, la valeur du ' . TEXT_GV_NAME . ' sera ajoutée à votre solde de ' . TEXT_GV_NAME . '. Si vous avez un solde de ' . TEXT_GV_NAME . ' positif,
-  vous remarquerez que le montant apparait désormais sur la page « Mon compte » et qu’il y a également un lien vers une page où vous pouvez envoyer le ' . TEXT_GV_NAME . ' à quelqu’un par e-mail.',
+  Une fois acheté, le montant du « ' . TEXT_GV_NAME . ' » sera ajouté à votre solde personnel de « ' . TEXT_GV_NAME . ' ». Si vous disposez de fonds sur votre solde de « ' . TEXT_GV_NAME . ' »,
+  vous constaterez que ce montant s’affiche sur la page « Mon compte », accompagnée d’un lien vers une page vous permettant d’envoyer le « ' . TEXT_GV_NAME . ' » à une tierce personne par e-mail.
+  Par ailleurs, votre solde de « ' . TEXT_GV_NAME . ' » apparaîtra comme option de paiement lors de la validation de votre commande.',
     'SUB_HEADING_TITLE_2' => 'Comment envoyer ' . TEXT_GV_NAMES,
-    'SUB_HEADING_TEXT_2' => 'Vous pouvez envoyer un ' . TEXT_GV_NAME . ' à partir de la la page Mon compte.
-  Lorsque vous envoyez un ' . TEXT_GV_NAME . ' vous devez préciser les éléments suivants :
-  Le nom de la personne à qui vous envoyez le ' . TEXT_GV_NAME . ';
-  L’adresse email de la personne à qui vous envoyez le ' . TEXT_GV_NAME . ';
-  Le montant que vous souhaitez envoyer (notez que vous n’êtes pas obligé d’envoyer le montant total
-   qui se trouve dans votre solde de ' . TEXT_GV_NAME . ');
-  Un court message facultatif qui apparaitra dans l’e-mail;
-  Veuillez vous assurer que vous avez saisi toutes les informations correctement,
-  même si vous aurez la possibilité de les modifier autant que vous le souhaitez
-  avant l’envoi effectif de l’e-mail.',
+    'SUB_HEADING_TEXT_2' => 'Vous pouvez envoyer un ' . TEXT_GV_NAME . ' si vous disposez d’un solde positif.<br>
+  Lorsque vous envoyez un(e) ' . TEXT_GV_NAME . ', vous devez préciser les éléments suivants :<br>
+  <ul>
+  <li>Le nom de la personne à qui vous envoyez le ' . TEXT_GV_NAME . '</li>
+  <li>L’adresse e-mail de la personne à qui vous envoyez le ' . TEXT_GV_NAME . '</li>
+  <li>Le montant que vous souhaitez envoyer</li>
+  <li>Un court message facultatif qui apparaîtra dans l’e-mail</li>
+  </ul>
+  Vous aurez la possibilité de modifier cela autant de fois que vous le souhaitez avant que l’e-mail ne soit effectivement envoyé.',
     'SUB_HEADING_TITLE_3' => 'Acheter avec ' . TEXT_GV_NAMES,
     'SUB_HEADING_TEXT_3' => 'Si vous avez des fonds dans le solde de votre ' . TEXT_GV_NAME . ',
   vous pouvez utiliser ces fonds pour acheter d’autres articles dans notre magasin.

@@ -25,6 +25,7 @@ $define = [
     'TEXT_INFO_TEMPLATE_AUTHOR' => 'Auteur du modèle : ',
     'TEXT_INFO_TEMPLATE_DESCRIPTION' => 'Description du modèle : ',
     'TEXT_INFO_TEMPLATE_INSTALLED' => 'Modèles installés : ',
+    'TEXT_INFO_LAYOUT_BOXES_NEXT_STEP' => 'Une fois que vous avez changé de modèle, l’étape suivante consiste à organiser vos blocs de mise en page.',
     'TEXT_INFO_HEADING_NEW_TEMPLATE' => 'Associer un modèle à une langue',
     'TEXT_INFO_INSERT_INTRO' => 'Sélectionnez ci-dessous une association du modèle à une langue',
     'IMAGE_NEW_TEMPLATE' => 'Créer une nouvelle association modèle/langue',
