@@ -122,9 +122,10 @@ INSERT INTO zones (zone_country_id, zone_code, zone_name) VALUES
 (@coid7, '988', 'Nouvelle-Calédonie'),
 (@coid3, '987', 'Polynésie française'),
 (@coid8, '975', 'Saint-Pierre-et-Miquelon'),
-/* Too long for ZC < 2.1.0. un-comment next line for version >= 2.1.0 */
+/* Too long for ZC < 2.1.0. un-comment next line for version >= 2.1.0. This zone is special with no permanent resident and you should not have any customer from there anyway. */
 /*(@coid10, '984', 'Terres australes et antarctiques françaises'),*/
-/* (xxx, '989', 'Clipperton'),
+/* The following French zones are not served by French postal services.
+ (xxx, '989', 'Clipperton'),
  (xxx, '977', 'Saint-Barthélemy'),
  (xxx, '978', 'Saint-Martin'),*/
 (@coid9, '986', 'Wallis-et-Futuna');
